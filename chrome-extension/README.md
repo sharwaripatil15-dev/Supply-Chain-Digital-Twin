@@ -24,9 +24,3 @@ simulated. The extension has no build step and no dependencies.
 Backend somewhere else? Open the panel's ⚙ settings, enter the API URL and save; the browser asks for permission to
 reach that host. The backend accepts calls from extension pages (`allow_origin_regex` for `chrome-extension://` in
 `backend/main.py`).
-
-## Tips for headlines
-
-The question is parsed by the LLM when an API key is set, otherwise by the rule parser, which recognises site ids
-(S2), site names, cities, lanes (F1->W3), durations ("for 10 days", "a week") and demand changes ("demand rises 40% in
-Chennai"). A headline that names no place in your network gets a clear "couldn't map" message instead of a guess.
